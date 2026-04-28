@@ -1,0 +1,3 @@
+Complexity,Loss,Equation
+1,1.182402,"0.9052705"
+2,0.00023929373,"sq(hash)"
